@@ -73,28 +73,28 @@ Este sprint cubre funcionalidades más avanzadas para la gestión de series y ac
 
 | Código  | Descripción                                                               | Prioridad | Complejidad |
 |---------|---------------------------------------------------------------------------|-------------|-----------|
-| **HU1.6** | Como administrador, quiero gestionar temporadas y capítulos.               | Alta        | 7         |
-| **HU1.7** | Como administrador, quiero asociar actores y directores a las películas o series. | Media       | 6         |
-| **HU2.1** | Como usuario, quiero registrarme en la plataforma.                        | Media        | 7         |
+| **HU1.6** | Como administrador, quiero gestionar temporadas y capítulos.               | Media        | 7         |
+| **HU1.7** | Como administrador, quiero asociar actores y directores a las películas o series. | Baja       | 6         |
+| **HU2.1** | Como usuario, quiero registrarme en la plataforma.                        | Alta        | 7         |
 | **HU2.2** | Como usuario, quiero iniciar sesión.                                      | Media        | 5         |
 | **HU2.3** | Como usuario, quiero editar mi perfil.                                    | Baja        | 5         |
-| **HU2.4** | Como usuario, quiero agregar un método de pago seguro.                    | Media       | 6         |
-| **HU2.5** | Como usuario, quiero cancelar mi suscripción o cambiar de plan.          | Media       | 5         |
+| **HU2.4** | Como usuario, quiero agregar un método de pago seguro.                    | Baja       | 6         |
+| **HU2.5** | Como usuario, quiero cancelar mi suscripción o cambiar de plan.          | Baja       | 5         |
 
-La complejidad es alta para HU1.6 (gestión de series) ya que incluye estructuras más complejas (temporadas/capítulos). El registro e inicio de sesión son de media complejidad, esenciales para habilitar la personalización.
+La complejidad es media para HU1.6 (gestión de series) ya que incluye estructuras más complejas (temporadas/capítulos). El registro e inicio de sesión son más complejos, ya que son esenciales para habilitar la personalización. El resto de funcionalidades son más sencillas.
 
 ## Sprint 3 - Priorización de personalización y recomendaciones
 Este sprint cubre funcionalidades más orientadas a la experiencia de usuario, especialmente en personalización y recomendaciones.
 
 | Código  | Descripción                                                               | Prioridad | Complejidad |
 |---------|---------------------------------------------------------------------------|-------------|-----------|
-| **HU3.1** | Como usuario, quiero recibir recomendaciones basadas en mis preferencias e historial. | Alta        | 8         |
+| **HU3.1** | Como usuario, quiero recibir recomendaciones basadas en mis preferencias e historial. | Baja        | 8         |
 | **HU3.2** | Como usuario, quiero marcar contenido con "me gusta".                    | Baja        | 5         |
-| **HU3.3** | Como usuario, quiero ver una lista de los contenidos que he visto recientemente. | Media       | 7         |
+| **HU3.3** | Como usuario, quiero ver una lista de los contenidos que he visto recientemente. | Baja       | 7         |
 | **HU3.4** | Como usuario, quiero agregar películas o series a una lista personalizada. | Media       | 6         |
-| **HU3.5** | Como usuario, quiero ver contenido nuevo o tendencias populares.          | Alta        | 8         |
+| **HU3.5** | Como usuario, quiero ver contenido nuevo o tendencias populares.          | Media        | 8         |
 
-La complejidad es alta en HU3.1 y HU3.5, ya que involucran algoritmos de recomendación y análisis de tendencias. Las demás funcionalidades son relativamente más sencillas.
+La complejidad es media-baja en general, ya que involucran algoritmos de recomendación y análisis de tendencias. Son funcionalidades relativamente más sencillas.
 
 ## Sprint 4 - Priorización de interfaz y accesibilidad
 Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, enfocándose en navegabilidad, búsqueda y accesibilidad.
