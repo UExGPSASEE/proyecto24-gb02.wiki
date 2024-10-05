@@ -37,21 +37,15 @@ A continuación, se presenta una estimación de las horas-esfuerzo necesarias pa
 
 El esfuerzo total estimado para implementar todas las funcionalidades descritas es de **30,25 horas**.
 
-## Cálculo de Costes
+# Dependencias entre requisitos.
 
-| **Rol**               | **Horas-esfuerzo disponibles** | **Coste/Hora (€)** | **Coste total para 4 sprints (€)** |
-|-----------------------|-------------------------------|--------------------|------------------------------------|
-| **Product Owner**      | 9                             | 50                 | 1.800                              |
-| **Scrum Master**       | 10                            | 40                 | 1.600                              |
-| **Desarrollador Senior**| 9                            | 35                 | 1.260                              |
-| **Desarrollador Junior**| 10                           | 20                 | 800                                |
-| **Total**              | 38                            | 145                | **5.460**                          |
+Para determinar qué relaciones existen entre las historias de usuario de nuestro proyecto, se ha llevado a cabo un análisis para establecer el orden en el que se deben desarrollar para que exista una armonía en la planificación. En primer lugar, la primera historia de usuario (HU1.1) conforma un inicio del proyecto, pues consiste en agregar contenido a la aplicación, por ello la mayoría de la aplicación depende de ella. Además, existen otros requisitos con un alto grado de dependencia como la HU1.4, con ella el usuario puede ver información detallada de los contenidos y, por tanto, todas las historias relacionadas con la interacción con el contenido como el “me gusta”, las recomendaciones personalizadas o el historial de visualización. Sin embargo, la HU2.1 conforma el registro de usuarios en la aplicación, por ello, las historias que tratan de editar perfil o inicio de sesión dependen de ella. Por último, existen historias que no poseen dependencia alguna como las centradas en crear una interfaz y que no están estrictamente relacionadas con que exista un contenido en la aplicación.
 
-El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **5.460 €**.
+![image](https://github.com/user-attachments/assets/c71cd065-95ea-4ffb-ad5f-0351d045de64)
 
 # Planificación de Tareas por Sprints
 
-Para determinar la prioridad de las historias, hemos valorado tanto la complejidad de su desarrollo como las historias de usuario que dependen de ellas. Así, una mayor complejidad en combinación con una mayor cantidad de historias dependientes será más prioritaria para nosotros.
+Para determinar la prioridad de las historias, que hemos incluido en este apartado, hemos valorado tanto la complejidad de su desarrollo como las historias de usuario que dependen de ellas. Así, una mayor complejidad en combinación con una mayor cantidad de historias dependientes será más prioritaria para nosotros.
 
 Además, esto nos permite determinar con mayor facilidad, debido a problemas de coste o tiempo, qué historias de usuario pueden ser descartadas o pospuestas, siendo estas aquellas sin historias de usuario dependientes y mayor dificultad de desarrollo.
 
@@ -108,8 +102,14 @@ Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, en
 
 La complejidad es media para todas las funcionalidades de interfaz, ya que involucra diseño de front-end responsive y optimización para accesibilidad.
 
-# Dependencias entre requisitos.
+# Cálculo de Costes
 
-Para determinar qué relaciones existen entre las historias de usuario de nuestro proyecto, se ha llevado a cabo un análisis para establecer el orden en el que se deben desarrollar para que exista una armonía en la planificación. En primer lugar, la primera historia de usuario (HU1.1) conforma un inicio del proyecto, pues consiste en agregar contenido a la aplicación, por ello la mayoría de la aplicación depende de ella. Además, existen otros requisitos con un alto grado de dependencia como la HU1.4, con ella el usuario puede ver información detallada de los contenidos y, por tanto, todas las historias relacionadas con la interacción con el contenido como el “me gusta”, las recomendaciones personalizadas o el historial de visualización. Sin embargo, la HU2.1 conforma el registro de usuarios en la aplicación, por ello, las historias que tratan de editar perfil o inicio de sesión dependen de ella. Por último, existen historias que no poseen dependencia alguna como las centradas en crear una interfaz y que no están estrictamente relacionadas con que exista un contenido en la aplicación.
+| **Rol**               | **Horas-esfuerzo disponibles** | **Coste/Hora (€)** | **Coste total para 4 sprints (€)** |
+|-----------------------|-------------------------------|--------------------|------------------------------------|
+| **Product Owner**      | 9                             | 50                 | 1.800                              |
+| **Scrum Master**       | 10                            | 40                 | 1.600                              |
+| **Desarrollador Senior**| 9                            | 35                 | 1.260                              |
+| **Desarrollador Junior**| 10                           | 20                 | 800                                |
+| **Total**              | 38                            | 145                | **5.460**                          |
 
-![image](https://github.com/user-attachments/assets/c71cd065-95ea-4ffb-ad5f-0351d045de64)
+El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **5.460 €**.
