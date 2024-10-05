@@ -51,6 +51,10 @@ El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilid
 
 # Planificación de Tareas por Sprints
 
+Para determinar la prioridad de las historias, hemos valorado tanto la complejidad de su desarrollo como las historias de usuario que dependen de ellas. Así, una mayor complejidad en combinación con una mayor cantidad de historias dependientes será más prioritaria para nosotros.
+
+Además, esto nos permite determinar con mayor facilidad, debido a problemas de coste o tiempo, qué historias de usuario pueden ser descartadas o pospuestas, siendo estas aquellas sin historias de usuario dependientes y mayor dificultad de desarrollo.
+
 ## Sprint 1 - Prioridad en funcionalidades de administración básicas
 Este sprint incluye las funcionalidades más básicas y esenciales para el administrador, ya que las operaciones como agregar, editar y eliminar contenido son esenciales para que el sistema tenga datos que puedan ser visualizados por los usuarios.
 
