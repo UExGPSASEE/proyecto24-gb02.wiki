@@ -35,7 +35,7 @@ A continuación, se presenta una estimación de las horas-esfuerzo necesarias pa
 
 ## Esfuerzo Total
 
-El esfuerzo total estimado para implementar todas las funcionalidades descritas es de **30,25 horas**.
+El esfuerzo total estimado para implementar todas las funcionalidades descritas es de **29,5 horas**.
 
 # Dependencias entre requisitos.
 
@@ -107,6 +107,14 @@ Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, en
 | **HU4.4** | Como usuario, quiero una plataforma accesible para usuarios con discapacidades. | Alta       | 6         |
 
 La complejidad es alta para todas las funcionalidades de interfaz, ya que involucra diseño de front-end responsive y optimización para accesibilidad.
+
+# Estimación del proyecto
+
+Llegados a este punto de la planificación, contamos con una estimación de las horas-esfuerzo requeridas para desarrollar cada una de las historias de usuario, de manera ideal. La suma total de estas horas es **29.5**. 
+
+Además, se han calculado las horas totales de esfuerzo ideales que tiene cada miembro del equipo. El total de estas horas para dedicarle al proyecto es de **38** horas. 
+
+Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resultado de **8.5** horas del proyecto que no estarán dedicadas al desarrollo de los requisitos y nos servirían de margen para posibles cambios u obstáculos inesperados. 
 
 # Cálculo de Costes
 
