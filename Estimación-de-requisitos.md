@@ -103,3 +103,9 @@ Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, en
 | **HU4.4** | Como usuario, quiero una plataforma accesible para usuarios con discapacidades. | Media       | 6         |
 
 La complejidad es media para todas las funcionalidades de interfaz, ya que involucra diseño de front-end responsive y optimización para accesibilidad.
+
+# Dependencias entre requisitos.
+
+Para determinar qué relaciones existen entre las historias de usuario de nuestro proyecto, se ha llevado a cabo un análisis para establecer el orden en el que se deben desarrollar para que exista una armonía en la planificación. En primer lugar, la primera historia de usuario (HU1.1) conforma un inicio del proyecto, pues consiste en agregar contenido a la aplicación, por ello la mayoría de la aplicación depende de ella. Además, existen otros requisitos con un alto grado de dependencia como la HU1.4, con ella el usuario puede ver información detallada de los contenidos y, por tanto, todas las historias relacionadas con la interacción con el contenido como el “me gusta”, las recomendaciones personalizadas o el historial de visualización. Sin embargo, la HU2.1 conforma el registro de usuarios en la aplicación, por ello, las historias que tratan de editar perfil o inicio de sesión dependen de ella. Por último, existen historias que no poseen dependencia alguna como las centradas en crear una interfaz y que no están estrictamente relacionadas con que exista un contenido en la aplicación.
+
+![image](https://github.com/user-attachments/assets/c71cd065-95ea-4ffb-ad5f-0351d045de64)
