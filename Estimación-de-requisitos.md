@@ -48,3 +48,58 @@ El esfuerzo total estimado para implementar todas las funcionalidades descritas 
 | **Total**              | 38                            | 145                | **5.460**                          |
 
 El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **5.460 €**.
+
+# Planificación de Tareas por Sprints
+
+## Sprint 1 - Prioridad en funcionalidades de administración básicas
+Este sprint incluye las funcionalidades más básicas y esenciales para el administrador, ya que las operaciones como agregar, editar y eliminar contenido son esenciales para que el sistema tenga datos que puedan ser visualizados por los usuarios.
+
+| Código  | Descripción                                                                   | Complejidad | Prioridad |
+|---------|-------------------------------------------------------------------------------|-------------|-----------|
+| **HU1.1** | Como administrador, quiero agregar nuevas películas y series al catálogo.     | Media       | 7         |
+| **HU1.2** | Como administrador, quiero editar la información de una película o serie.     | Baja        | 5         |
+| **HU1.3** | Como administrador, quiero eliminar contenido del sistema.                    | Baja        | 3         |
+| **HU1.4** | Como usuario, quiero ver información detallada de una película o serie.       | Media       | 7         |
+| **HU1.5** | Como administrador, quiero categorizar el contenido por géneros y etiquetas.   | Media       | 5         |
+
+La complejidad es media en general, las funcionalidades de agregar y editar son más complejas por la necesidad de manejar formularios, validaciones y bases de datos. La eliminación es más simple, pero dependiente del contenido previamente agregado.
+
+## Sprint 2 - Prioridad en gestión de usuarios y administración avanzada
+Este sprint cubre funcionalidades más avanzadas para la gestión de series y actores, así como las funcionalidades básicas para los usuarios, como el registro y la gestión de sus perfiles.
+
+| Código  | Descripción                                                               | Complejidad | Prioridad |
+|---------|---------------------------------------------------------------------------|-------------|-----------|
+| **HU1.6** | Como administrador, quiero gestionar temporadas y capítulos.               | Alta        | 7         |
+| **HU1.7** | Como administrador, quiero asociar actores y directores a las películas o series. | Media       | 6         |
+| **HU2.1** | Como usuario, quiero registrarme en la plataforma.                        | Baja        | 7         |
+| **HU2.2** | Como usuario, quiero iniciar sesión.                                      | Baja        | 5         |
+| **HU2.3** | Como usuario, quiero editar mi perfil.                                    | Baja        | 5         |
+| **HU2.4** | Como usuario, quiero agregar un método de pago seguro.                    | Media       | 6         |
+| **HU2.5** | Como usuario, quiero cancelar mi suscripción o cambiar de plan.          | Media       | 5         |
+
+La complejidad es alta para HU1.6 (gestión de series) ya que incluye estructuras más complejas (temporadas/capítulos). El registro e inicio de sesión son de baja complejidad, pero esenciales para habilitar la personalización.
+
+## Sprint 3 - Priorización de personalización y recomendaciones
+Este sprint cubre funcionalidades más orientadas a la experiencia de usuario, especialmente en personalización y recomendaciones.
+
+| Código  | Descripción                                                               | Complejidad | Prioridad |
+|---------|---------------------------------------------------------------------------|-------------|-----------|
+| **HU3.1** | Como usuario, quiero recibir recomendaciones basadas en mis preferencias e historial. | Alta        | 8         |
+| **HU3.2** | Como usuario, quiero marcar contenido con "me gusta".                    | Baja        | 5         |
+| **HU3.3** | Como usuario, quiero ver una lista de los contenidos que he visto recientemente. | Media       | 7         |
+| **HU3.4** | Como usuario, quiero agregar películas o series a una lista personalizada. | Media       | 6         |
+| **HU3.5** | Como usuario, quiero ver contenido nuevo o tendencias populares.          | Alta        | 8         |
+
+La complejidad es alta en HU3.1 y HU3.5, ya que involucran algoritmos de recomendación y análisis de tendencias. Las demás funcionalidades son relativamente más sencillas.
+
+## Sprint 4 - Priorización de interfaz y accesibilidad
+Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, enfocándose en navegabilidad, búsqueda y accesibilidad.
+
+| Código  | Descripción                                                               | Complejidad | Prioridad |
+|---------|---------------------------------------------------------------------------|-------------|-----------|
+| **HU4.1** | Como usuario, quiero una interfaz clara y fácil de navegar.              | Media       | 7         |
+| **HU4.2** | Como usuario, quiero una barra de búsqueda para encontrar contenido específico. | Media       | 7         |
+| **HU4.3** | Como usuario, quiero una interfaz responsive para acceder desde cualquier dispositivo. | Media       | 6         |
+| **HU4.4** | Como usuario, quiero una plataforma accesible para usuarios con discapacidades. | Media       | 6         |
+
+La complejidad es media para todas las funcionalidades de interfaz, ya que involucra diseño de front-end responsive y optimización para accesibilidad.
