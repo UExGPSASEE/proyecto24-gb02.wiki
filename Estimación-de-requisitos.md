@@ -4,7 +4,7 @@ El proyecto consiste en el desarrollo de una plataforma de contenido donde los u
 
 A continuación, se presenta una estimación de las horas-esfuerzo necesarias para completar los diferentes requisitos de usuarios y administradores, así como el coste total del proyecto basado en el esfuerzo de los roles involucrados.
 
-## 1. Funcionalidades para el Administrador:
+## 1. Funcionalidades para el Administrador
 
 - **HU1.1**: Agregar nuevas películas y series al catálogo **(3 horas)**.
 - **HU1.2**: Editar información de películas o series **(1.5 horas)**.
@@ -13,7 +13,7 @@ A continuación, se presenta una estimación de las horas-esfuerzo necesarias pa
 - **HU1.6**: Gestionar temporadas y capítulos de series **(1.5 horas)**.
 - **HU1.7**: Asociar actores y directores a películas o series **(2 horas)**.
 
-## 2. Funcionalidades para el Usuario:
+## 2. Funcionalidades para el Usuario
 
 - **HU2.1**: Registro en la plataforma **(1.5 horas)**.
 - **HU2.2**: Iniciar sesión en la plataforma **(0.75 horas)**.
@@ -26,18 +26,18 @@ A continuación, se presenta una estimación de las horas-esfuerzo necesarias pa
 - **HU3.4**: Agregar películas o series a la lista personalizada **(0.75 horas)**.
 - **HU3.5**: Ver sugerencias de contenido nuevo o popular **(3 horas)**.
 
-## 3. Interfaz de Usuario:
+## 3. Interfaz de Usuario
 
 - **HU4.1**: Interfaz clara y fácil de navegar **(2 horas)**.
 - **HU4.2**: Barra de búsqueda para contenido específico **(1.5 horas)**.
 - **HU4.3**: Interfaz adaptativa para diferentes dispositivos **(2 horas)**.
 - **HU4.4**: Optimización para usuarios con discapacidades **(1 hora)**.
 
-## Esfuerzo Total:
+## Esfuerzo Total
 
 El esfuerzo total estimado para implementar todas las funcionalidades descritas es de **30,25 horas**.
 
-## Cálculo de Costes:
+## Cálculo de Costes
 
 | **Rol**               | **Horas-esfuerzo disponibles** | **Coste/Hora (€)** | **Coste total para 4 sprints (€)** |
 |-----------------------|-------------------------------|--------------------|------------------------------------|
