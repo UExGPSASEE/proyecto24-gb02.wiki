@@ -58,7 +58,7 @@ Los niveles de prioridad que hemos establecido y las razones de su asignación s
 ## Sprint 1 - Prioridad en funcionalidades de administración básicas
 Este sprint incluye las funcionalidades más básicas y esenciales para el administrador, ya que las operaciones como agregar, editar y eliminar contenido son esenciales para que el sistema tenga datos que puedan ser visualizados por los usuarios.
 
-| Código  | Descripción                                                                   | Complejidad | Prioridad |
+| Código  | Descripción                                                                   | Prioridad | Complejidad |
 |---------|-------------------------------------------------------------------------------|-------------|-----------|
 | **HU1.1** | Como administrador, quiero agregar nuevas películas y series al catálogo.     | Alta      | 7         |
 | **HU1.2** | Como administrador, quiero editar la información de una película o serie.     | Media      | 5         |
@@ -71,7 +71,7 @@ La complejidad es media en general, las funcionalidades de agregar y editar son 
 ## Sprint 2 - Prioridad en gestión de usuarios y administración avanzada
 Este sprint cubre funcionalidades más avanzadas para la gestión de series y actores, así como las funcionalidades básicas para los usuarios, como el registro y la gestión de sus perfiles.
 
-| Código  | Descripción                                                               | Complejidad | Prioridad |
+| Código  | Descripción                                                               | Prioridad | Complejidad |
 |---------|---------------------------------------------------------------------------|-------------|-----------|
 | **HU1.6** | Como administrador, quiero gestionar temporadas y capítulos.               | Alta        | 7         |
 | **HU1.7** | Como administrador, quiero asociar actores y directores a las películas o series. | Media       | 6         |
@@ -86,7 +86,7 @@ La complejidad es alta para HU1.6 (gestión de series) ya que incluye estructura
 ## Sprint 3 - Priorización de personalización y recomendaciones
 Este sprint cubre funcionalidades más orientadas a la experiencia de usuario, especialmente en personalización y recomendaciones.
 
-| Código  | Descripción                                                               | Complejidad | Prioridad |
+| Código  | Descripción                                                               | Prioridad | Complejidad |
 |---------|---------------------------------------------------------------------------|-------------|-----------|
 | **HU3.1** | Como usuario, quiero recibir recomendaciones basadas en mis preferencias e historial. | Alta        | 8         |
 | **HU3.2** | Como usuario, quiero marcar contenido con "me gusta".                    | Baja        | 5         |
@@ -99,7 +99,7 @@ La complejidad es alta en HU3.1 y HU3.5, ya que involucran algoritmos de recomen
 ## Sprint 4 - Priorización de interfaz y accesibilidad
 Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, enfocándose en navegabilidad, búsqueda y accesibilidad.
 
-| Código  | Descripción                                                               | Complejidad | Prioridad |
+| Código  | Descripción                                                               | Prioridad | Complejidad |
 |---------|---------------------------------------------------------------------------|-------------|-----------|
 | **HU4.1** | Como usuario, quiero una interfaz clara y fácil de navegar.              | Alta       | 7         |
 | **HU4.2** | Como usuario, quiero una barra de búsqueda para encontrar contenido específico. | Alta       | 7         |
