@@ -86,7 +86,7 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
   - Si las credenciales son correctas, el usuario accede a su cuenta.
   - Si son incorrectas, se muestra un mensaje de error.
 
-- **HU2.5**: Como usuario, quiero editar mi perfil (nombre, contraseña, idioma, preferencia de contenido) para personalizar mi experiencia.
+- **HU2.3**: Como usuario, quiero editar mi perfil (nombre, contraseña, idioma, preferencia de contenido) para personalizar mi experiencia.
 
   **Condiciones de aceptación**:
   - El usuario puede acceder a la configuración de su perfil desde su cuenta.
@@ -94,13 +94,13 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
   - Los cambios son guardados inmediatamente y reflejados en su perfil.
   - El sistema confirma los cambios con un mensaje.
 
-- **HU2.6**: Como usuario, quiero agregar un método de pago seguro para suscribirme a la plataforma.
+- **HU2.4**: Como usuario, quiero agregar un método de pago seguro para suscribirme a la plataforma.
 
   **Condiciones de aceptación**:
   - El usuario puede seleccionar el método de pago que prefiera.
   - El sistema confirma la adición exitosa con un mensaje.
 
-- **HU2.7**: Como usuario, quiero cancelar mi suscripción o cambiar el plan en cualquier momento para gestionar mi cuenta según mis preferencias.
+- **HU2.5**: Como usuario, quiero cancelar mi suscripción o cambiar el plan en cualquier momento para gestionar mi cuenta según mis preferencias.
 
   **Condiciones de aceptación**:
   - El usuario puede acceder a la página de gestión de suscripciones desde su cuenta.
