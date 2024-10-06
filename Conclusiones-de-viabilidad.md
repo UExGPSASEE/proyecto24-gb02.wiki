@@ -2,40 +2,46 @@
 
 El proyecto consiste en el desarrollo de una plataforma de contenido donde los usuarios pueden registrarse, visualizar películas o series, interactuar con el contenido mediante diversas funcionalidades (por ejemplo, marcar “me gusta”, obtener recomendaciones, etc.), y donde los administradores tienen el control sobre la gestión del catálogo.
 
-A continuación, se presenta una estimación de las horas-esfuerzo necesarias para completar los diferentes requisitos de usuarios y administradores, así como el coste total del proyecto basado en el esfuerzo de los roles involucrados.
+A continuación, se presenta una estimación de las horas-esfuerzo necesarias para completar los diferentes requisitos de usuarios y administradores, divididos en los épicos, así como el coste total del proyecto basado en el esfuerzo de los roles involucrados.
 
-## 1. Funcionalidades para el Administrador
 
-- **HU1.1**: Agregar nuevas películas y series al catálogo **(3 horas)**.
-- **HU1.2**: Editar información de películas o series **(1.5 horas)**.
-- **HU1.3**: Eliminar contenido del sistema **(0.75 horas)**.
-- **HU1.5**: Categorizar contenido por géneros y etiquetas **(2 horas)**.
-- **HU1.6**: Gestionar temporadas y capítulos de series **(1.5 horas)**.
-- **HU1.7**: Asociar actores y directores a películas o series **(2 horas)**.
+## E1. Gestionar los contenidos
 
-## 2. Funcionalidades para el Usuario
+- **HU1.1**: Agregar nuevas películas y series al catálogo **(4.5 horas)**.
+- **HU1.2**: Editar información de películas o series **(2.25 horas)**.
+- **HU1.3**: Eliminar contenido del sistema **(1.25 horas)**.
+- **HU1.4**: Ver información detallada del contenido **(0.75 horas)**.
+- **HU1.5**: Categorizar contenido por géneros y etiquetas **(3 horas)**.
+- **HU1.6**: Gestionar temporadas y capítulos de series **(2.25 horas)**.
+- **HU1.7**: Asociar actores y directores a películas o series **(3 horas)**.
 
-- **HU2.1**: Registro en la plataforma **(1.5 horas)**.
-- **HU2.2**: Iniciar sesión en la plataforma **(0.75 horas)**.
-- **HU2.3**: Editar perfil **(1.25 horas)**.
-- **HU2.4**: Agregar método de pago seguro **(0.5 horas)**.
-- **HU2.5**: Cancelar suscripción o cambiar el plan **(0.5 horas)**.
-- **HU3.1**: Recibir recomendaciones de contenido **(2.5 horas)**.
-- **HU3.2**: Marcar películas o series con "me gusta" **(0.5 horas)**.
-- **HU3.3**: Ver lista de contenido visto recientemente **(0.5 horas)**.
-- **HU3.4**: Agregar películas o series a la lista personalizada **(0.75 horas)**.
-- **HU3.5**: Ver sugerencias de contenido nuevo o popular **(3 horas)**.
+## E2. Gestionar los usuarios y sus perfiles
 
-## 3. Interfaz de Usuario
+- **HU2.1**: Registro en la plataforma **(2.25 horas)**.
+- **HU2.2**: Iniciar sesión en la plataforma **(1.25 horas)**.
+- **HU2.3**: Editar perfil **(2 horas)**.
+- **HU2.4**: Agregar método de pago seguro **(0.75 horas)**.
+- **HU2.5**: Cancelar suscripción o cambiar el plan **(0.75 horas)**.
 
-- **HU4.1**: Interfaz clara y fácil de navegar **(2 horas)**.
-- **HU4.2**: Barra de búsqueda para contenido específico **(1.5 horas)**.
-- **HU4.3**: Interfaz adaptativa para diferentes dispositivos **(2 horas)**.
-- **HU4.4**: Optimización para usuarios con discapacidades **(1 hora)**.
+## E3. Gestionar las interacciones
+
+- **HU3.1**: Recibir recomendaciones de contenido **(3.75 horas)**.
+- **HU3.2**: Marcar películas o series con "me gusta" **(0.75 horas)**.
+- **HU3.3**: Ver lista de contenido visto recientemente **(0.75 horas)**.
+- **HU3.4**: Agregar películas o series a la lista personalizada **(1.25 horas)**.
+- **HU3.5**: Ver sugerencias de contenido nuevo o popular **(4.5 horas)**.
+
+## E4. Desarrollar una interfaz accesible
+
+- **HU4.1**: Interfaz clara y fácil de navegar **(3 horas)**.
+- **HU4.2**: Barra de búsqueda para contenido específico **(2.25 horas)**.
+- **HU4.3**: Interfaz adaptativa para diferentes dispositivos **(3 horas)**.
+- **HU4.4**: Optimización para usuarios con discapacidades **(1.5 horas)**.
+
 
 ## Esfuerzo Total
 
-El esfuerzo total estimado para implementar todas las funcionalidades descritas es de **29,5 horas**.
+El esfuerzo total estimado para implementar todas las funcionalidades descritas es de **44,75 horas**.
 
 # Dependencias entre requisitos.
 
@@ -102,7 +108,7 @@ Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, en
 | Código  | Descripción                                                               | Prioridad | Complejidad |
 |---------|---------------------------------------------------------------------------|-------------|-----------|
 | **HU4.1** | Como usuario, quiero una interfaz clara y fácil de navegar.              | Alta       | 7         |
-| **HU4.2** | Como usuario, quiero una barra de búsqueda para encontrar contenido específico. | Alta       | 7         |
+| **HU4.2** | Como usuario, quiero una barra de búsqueda para encontrar contenido específico. | Media       | 7         |
 | **HU4.3** | Como usuario, quiero una interfaz responsive para acceder desde cualquier dispositivo. | Alta       | 6         |
 | **HU4.4** | Como usuario, quiero una plataforma accesible para usuarios con discapacidades. | Alta       | 6         |
 
