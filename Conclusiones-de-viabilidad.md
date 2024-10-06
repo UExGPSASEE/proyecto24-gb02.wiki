@@ -110,11 +110,11 @@ La complejidad es alta para todas las funcionalidades de interfaz, ya que involu
 
 # Estimación del proyecto
 
-Llegados a este punto de la planificación, contamos con una estimación de las horas-esfuerzo requeridas para desarrollar cada una de las historias de usuario, de manera ideal. La suma total de estas horas es **29.5**. 
+Llegados a este punto de la planificación, contamos con una estimación de las horas-esfuerzo requeridas para desarrollar cada una de las historias de usuario, de manera ideal. La suma total de estas horas es 44,75.
 
-Además, se han calculado las horas totales de esfuerzo ideales que tiene cada miembro del equipo. El total de estas horas para dedicarle al proyecto es de **38** horas. 
+Además, se han calculado las horas totales de esfuerzo ideales que tiene cada miembro del equipo. El total de estas horas para dedicarle al proyecto es de 23.2 horas por cada sprint. No obstante, se debe tener en cuenta la suma de horas totales durante la duración del proyecto, el cuál se divide en cuatro sprints. Por ello, las horas de esfuerzo ideales multiplicadas por los cuatro sprints es de 92,8.
 
-Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resultado de **8.5** horas del proyecto que no estarán dedicadas al desarrollo de los requisitos y nos servirían de margen para posibles cambios u obstáculos inesperados. 
+Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resultado de 48,05 horas del proyecto que no estarán dedicadas al desarrollo de los requisitos y nos servirían de margen para posibles cambios u obstáculos inesperados.
 
 # Cálculo de Costes
 
