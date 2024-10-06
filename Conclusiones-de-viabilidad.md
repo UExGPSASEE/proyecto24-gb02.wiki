@@ -114,6 +114,17 @@ Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, en
 
 La complejidad es alta para todas las funcionalidades de interfaz, ya que involucra diseño de front-end responsive y optimización para accesibilidad.
 
+# ESTUDIO DE VIABILIDAD
+Para el estudio de la viabilidad se ha hecho uso de la métrica de horas-hombre u horas ideales. El estudio de viabilidad general incluye los requisitos agrupados dentro de cada sprint y la capacidad total del equipo de trabajo.
+
+![image](https://github.com/user-attachments/assets/f44af197-5333-49df-b4f9-5e273b8a41f5)
+
+El estudio de viabilidad por rol está orientado a poder observar la capacidad de cada miembro del equipo por rol frente a las necesidades de cada historia de usuario.
+
+![image](https://github.com/user-attachments/assets/17b14bfb-03b9-4671-a1aa-96b60601c7b3)
+
+
+
 # Estimación del proyecto
 
 Llegados a este punto de la planificación, contamos con una estimación de las horas-esfuerzo requeridas para desarrollar cada una de las historias de usuario, de manera ideal. La suma total de estas horas es 44,75.
