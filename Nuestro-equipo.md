@@ -8,7 +8,7 @@ El proceso de desarrollo a seguir será un **proceso ágil**. Las ventajas de es
 - **Hace hincapié en el producto final**. Al estar centrados en resultados, se adecua a las evaluaciones académicas que determinan nuestra nota.
 - **Requisitos y garantía de calidad basados en pruebas**. Una adecuada definición de los requisitos y pruebas para validar la calidad de nuestro trabajo serán claves para el éxito.
 
-### Desventajas:
+### Desventajas
 - **Difícil de ampliar a grandes proyectos**: Esto no será un problema dado que nuestro proyecto es de tamaño medio.
 - **Requiere experiencia y habilidades**: Aunque relevante, el contexto estudiantil nos ofrece un mayor margen de error.
 - **La construcción de casos de prueba es compleja**: La experiencia previa en la universidad nos ha ayudado a desarrollar esta habilidad, lo cual reducirá el impacto.
