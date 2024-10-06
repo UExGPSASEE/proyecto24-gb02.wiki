@@ -120,10 +120,10 @@ Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resulta
 
 | **Rol**               | **Horas-esfuerzo disponibles** | **Coste/Hora (€)** | **Coste total para 4 sprints (€)** |
 |-----------------------|-------------------------------|--------------------|------------------------------------|
-| **Product Owner**      | 9                             | 50                 | 1.800                              |
-| **Scrum Master**       | 10                            | 40                 | 1.600                              |
-| **Desarrollador Senior**| 9                            | 35                 | 1.260                              |
-| **Desarrollador Junior**| 10                           | 20                 | 800                                |
-| **Total**              | 38                            | 145                | **5.460**                          |
+| **Product Owner**      | 6                             | 50                 | 1200                              |
+| **Scrum Master**       | 6.8                            | 40                 | 1088                              |
+| **Desarrollador Senior**| 4.4                            | 35                 | 616                              |
+| **Desarrollador Junior**| 6                           | 20                 | 480                                |
+| **Total**              | 23.2                            | 145                | **3384**                          |
 
-El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **5.460 €**.
+El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **3384 €**.
