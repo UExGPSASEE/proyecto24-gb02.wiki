@@ -15,7 +15,7 @@ Para valorar el éxito de nuestro proyecto, tanto durante el desarrollo como al 
 - **Velocidad del equipo**: Capacidad para lograr completar los objetivos propuestos en tiempo y forma en cada Sprint e, idealmente, antes del tiempo estimado.
 - **Tasa de resolución**: La cantidad de errores identificados y solucionados dentro de cada sprint.
 - **Satisfacción del propio equipo**: Retrospectiva de la moral y satisfacción con el proceso de trabajo.
-- **Funcionalidades completadas**: Porcentaje de historias de usuario y requisitos completados con respecto al backlog inicial del producto.
+- **Funcionalidades completadas**: Porcentaje de historias de usuario completadas con respecto al backlog inicial del producto.
 - **Usabilidad**: Pruebas de usabilidad para medir la facilidad de interacción con la web.
 - **Número de errores**: Fallos que se localicen tras el despliegue del producto final.
 - **Documentación actualizada**: Revisión de la wiki para asegurar que todos los cambios y las decisiones tomadas se reflejan en ella continuamente.
@@ -35,8 +35,8 @@ Teniendo en cuenta que nuestro proyecto se desarrolla en un contexto universitar
 ### Sobre las restricciones técnicas
 - Dado que el proyecto no es comercial, se utilizará una base de datos ligera y de capacidad limitada.
 - Los servidores serán locales y usaremos entornos de prueba, sin necesidad de dar soporte a un tráfico a gran escala.
-- Dado que no manejaremos datos sensibles reales, se proporcionará una medida de seguridad adecuada con autenticación de los usuarios y controles de acceso, pero sin complejidades como cifrado.
+- Dado que no manejaremos datos sensibles reales, se proporcionará una medida de seguridad adecuada con autenticación de los usuarios y controles de acceso, pero sin complejidades más allá de las funcionalidades de registro de cuentas e inicio de sesión.
 
 ### Sobre los objetivos y las necesidades del negocio
-- No se considerarán aspectos como publicidad, suscripciones y métodos de pago reales al no buscar rentabilidad real.
-- Al haber un tiempo de entrega fijo, las funcionalidades más complejas podrían simplificarse o posponerse en función de cambios o dificultades en su cumplimiento.
+- No se considerarán aspectos como publicidad, suscripciones y métodos de pago reales al no buscar rentabilidad real, aunque se simulará la inclusión y modificación de estos últimos.
+- Al haber un tiempo de entrega fijo, las funcionalidades más complejas podrían simplificarse o posponerse en función de cambios o dificultades en su cumplimiento, algo que el propio proceso de SCRUM tiene en consideración.
