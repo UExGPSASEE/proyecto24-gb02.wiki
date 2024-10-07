@@ -40,62 +40,62 @@ Usaremos la métrica de **horas-esfuerzo** para calcular la capacidad del equipo
 
 | Día       | Mañana | Tarde        |
 |-----------|--------|--------------|
-| Lunes     | 2 horas| 2 horas      |
-| Martes    | 2 horas| Ocupado      |
+| Lunes     | Ocupado| 2 horas      |
+| Martes    | Ocupado| Ocupado      |
 | Miércoles | 2 horas| 2 horas      |
 | Jueves    | 2 horas| 2 horas      |
-| Viernes   | Ocupado| 2 horas      |
+| Viernes   | Ocupado| Ocupado      |
 
-- **Horas disponibles por iteración**: 22 horas
-- **Horas disponibles para otros proyectos**: 6 horas
-- **Tiempo personal (20%)**: 3.2 horas
-- **Tiempo de Gestión**: 4 horas
-- **Relación horas-esfuerzo disponible**: 9 horas
+- **Horas disponibles por iteración**: 13 horas
+- **Horas disponibles para otros proyectos**: 3 horas
+- **Tiempo personal (20%)**: 2 horas
+- **Tiempo de Gestión**: 2 horas
+- **Relación horas-esfuerzo disponible**: 6 horas
 
 ### Amanda Merino Tapia
 
 | Día       | Mañana | Tarde        |
 |-----------|--------|--------------|
-| Lunes     | 2 horas| 2 horas      |
-| Martes    | 2 horas| Ocupado      |
+| Lunes     | Ocupado| 2 horas      |
+| Martes    | Ocupado| Ocupado      |
 | Miércoles | 2 horas| 2 horas      |
 | Jueves    | 2 horas| 3 horas      |
-| Viernes   | 2 horas| Ocupado      |
+| Viernes   | Ocupado| Ocupado      |
 
-- **Horas disponibles por iteración**: 21 horas
-- **Horas disponibles para este proyecto**: 17 horas
-- **Tiempo personal (20%)**: 3.4 horas
-- **Tiempo de Gestión**: 4 horas
-- **Relación horas-esfuerzo disponible**: 10 horas
+- **Horas disponibles por iteración**: 14.5 horas
+- **Horas disponibles para otros proyecto**: 3.5 horas
+- **Tiempo personal (20%)**: 2.2 horas
+- **Tiempo de Gestión**: 2 horas
+- **Relación horas-esfuerzo disponible**: 6.8 horas
 
 ### Jaime Masa Pastor
 
 | Día       | Mañana | Tarde        |
 |-----------|--------|--------------|
 | Lunes     | Ocupado| 2 horas      |
-| Martes    | 2 horas| Ocupado      |
+| Martes    | Ocupado| Ocupado      |
 | Miércoles | 2 horas| 2 horas      |
 | Jueves    | Ocupado| Ocupado      |
-| Viernes   | 2 horas| 2 horas      |
+| Viernes   | 2 horas| Ocupado      |
 
-- **Horas disponibles por iteración**: 15.5 horas
-- **Horas disponibles para este proyecto**: 12 horas
-- **Tiempo personal (20%)**: 2.4 horas
-- **Tiempo de Gestión**: 4 horas
-- **Relación horas-esfuerzo disponible**: 9 horas
+- **Horas disponibles por iteración**: 10 horas
+- **Horas disponibles para otros proyecto**: 2 horas
+- **Tiempo personal (20%)**: 1.6 horas
+- **Tiempo de Gestión**: 2 horas
+- **Relación horas-esfuerzo disponible**: 4.4 horas
 
 ### Alexis Sancho Garrido
 
 | Día       | Mañana | Tarde        |
 |-----------|--------|--------------|
-| Lunes     | 4 horas| 2 horas      |
+| Lunes     | Ocupado| 2 horas      |
 | Martes    | 2 horas| Ocupado      |
 | Miércoles | Ocupado| 2 horas      |
 | Jueves    | 2 horas| Ocupado      |
-| Viernes   | 4 horas| 2 horas      |
+| Viernes   | Ocupado| 2 horas      |
 
-- **Horas disponibles por iteración**: 24 horas
-- **Horas disponibles para este proyecto**: 18 horas
-- **Tiempo personal (20%)**: 3.6 horas
-- **Tiempo de Gestión**: 4 horas
-- **Relación horas-esfuerzo disponible**: 10 horas
+- **Horas disponibles por iteración**: 19 horas
+- **Horas disponibles para otros proyecto**: 10 horas
+- **Tiempo personal (20%)**: 2 horas
+- **Tiempo de Gestión**: 2 horas
+- **Relación horas-esfuerzo disponible**: 6 horas
