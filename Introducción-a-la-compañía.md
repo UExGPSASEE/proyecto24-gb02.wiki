@@ -26,26 +26,26 @@ A continuación, con intención informativa y organizativa, se aportan los horar
 
 |            | Lunes               | Martes              | Miércoles          | Jueves             | Viernes            |
 |------------|---------------------|---------------------|--------------------|--------------------|--------------------|
-| **Mañana** | De 9 a 12           | De 9 a 12           | De 9 a 12          | De 9 a 12          | Ocupado            |
-| **Tarde**  | De 17:30 a 19:30    | Ocupado             | De 17:30 a 19:30   | De 17 a 20         | De 17 a 20         |
+| **Mañana** | Ocupado             | Ocupado             | De 9 a 12          | De 9 a 12          | Ocupado            |
+| **Tarde**  | De 17:30 a 19:30    | Ocupado             | De 17:30 a 19:30   | De 17 a 20         | Ocupado            |
 
 ### Amanda Merino Tapia
 
 |            | Lunes               | Martes              | Miércoles          | Jueves             | Viernes            |
 |------------|---------------------|---------------------|--------------------|--------------------|--------------------|
-| **Mañana** | De 9 a 11 y de 12 a 13 | De 12 a 14        | De 9 a 12          | De 9 a 12          | De 9 a 12          |
+| **Mañana** | De 12 a 13:30       | Ocupado             | De 9 a 12          | De 9 a 12          | Ocupado            |
 | **Tarde**  | De 17:30 a 19:30    | Ocupado             | De 17:30 a 19:30   | De 17 a 20         | Ocupado            |
 
 ### Jaime Masa Pastor
 
 |            | Lunes               | Martes              | Miércoles          | Jueves             | Viernes            |
 |------------|---------------------|---------------------|--------------------|--------------------|--------------------|
-| **Mañana** | Ocupado             | De 11 a 13:30       | De 11 a 14         | Ocupado            | De 11 a 14         |
-| **Tarde**  | De 17:30 a 19:30    | Ocupado             | De 17:30 a 19:30   | Ocupado            | De 17 a 20         |
+| **Mañana** | Ocupado             | Ocupado             | De 11 a 14         | Ocupado            | De 11 a 14         |
+| **Tarde**  | De 17:30 a 19:30    | Ocupado             | De 17:30 a 19:30   | Ocupado            | Ocupado            |
 
 ### Alexis Sancho Garrido
 
 |            | Lunes               | Martes              | Miércoles          | Jueves             | Viernes            |
 |------------|---------------------|---------------------|--------------------|--------------------|--------------------|
-| **Mañana** | De 9 a 13           | De 11:30 a 13:30    | Ocupado            | De 12:30 a 14      | De 10:30 a 14      |
-| **Tarde**  | De 17:30 a 19:30    | Ocupado             | De 17:30 a 19:30   | Ocupado            | De 15:30 a 20      |
+| **Mañana** | Ocupado             | De 11:30 a 13:30    | Ocupado            | De 12:30 a 14:30   | Ocupado            |
+| **Tarde**  | De 17:30 a 19:30    | Ocupado             | De 17:30 a 19:30   | Ocupado            | De 15:30 a 20:30   |
