@@ -72,8 +72,6 @@ Este sprint incluye las funcionalidades más básicas y esenciales para el admin
 | **HU1.4** | Como usuario, quiero ver información detallada de una película o serie.       | Media     | 7         |
 | **HU1.5** | Como administrador, quiero categorizar el contenido por géneros y etiquetas.  | Media       | 5         |
 
-La complejidad es media en general, las funcionalidades de agregar y editar son más complejas por la necesidad de manejar formularios, validaciones y bases de datos. La eliminación es más simple, pero dependiente del contenido previamente agregado.
-
 ## Sprint 2 - Prioridad en gestión de usuarios y administración avanzada
 Este sprint cubre funcionalidades más avanzadas para la gestión de series y actores, así como las funcionalidades básicas para los usuarios, como el registro y la gestión de sus perfiles.
 
@@ -87,8 +85,6 @@ Este sprint cubre funcionalidades más avanzadas para la gestión de series y ac
 | **HU2.4** | Como usuario, quiero agregar un método de pago seguro.                    | Baja       | 6         |
 | **HU2.5** | Como usuario, quiero cancelar mi suscripción o cambiar de plan.          | Baja       | 5         |
 
-La complejidad es media para HU1.6 (gestión de series) ya que incluye estructuras más complejas (temporadas/capítulos). El registro e inicio de sesión son más complejos, ya que son esenciales para habilitar la personalización. El resto de funcionalidades son más sencillas.
-
 ## Sprint 3 - Priorización de personalización y recomendaciones
 Este sprint cubre funcionalidades más orientadas a la experiencia de usuario, especialmente en personalización y recomendaciones.
 
@@ -100,8 +96,6 @@ Este sprint cubre funcionalidades más orientadas a la experiencia de usuario, e
 | **HU3.4** | Como usuario, quiero agregar películas o series a una lista personalizada. | Media       | 6         |
 | **HU3.5** | Como usuario, quiero ver contenido nuevo o tendencias populares.          | Media        | 8         |
 
-La complejidad es media-baja en general, ya que involucran algoritmos de recomendación y análisis de tendencias. Son funcionalidades relativamente más sencillas.
-
 ## Sprint 4 - Priorización de interfaz y accesibilidad
 Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, enfocándose en navegabilidad, búsqueda y accesibilidad.
 
@@ -112,8 +106,6 @@ Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, en
 | **HU4.3** | Como usuario, quiero una interfaz responsive para acceder desde cualquier dispositivo. | Alta       | 6         |
 | **HU4.4** | Como usuario, quiero una plataforma accesible para usuarios con discapacidades. | Alta       | 6         |
 
-La complejidad es alta para todas las funcionalidades de interfaz, ya que involucra diseño de front-end responsive y optimización para accesibilidad.
-
 # ESTUDIO DE VIABILIDAD
 Para el estudio de la viabilidad se ha hecho uso de la métrica de horas-hombre u horas ideales. El estudio de viabilidad general incluye los requisitos agrupados dentro de cada sprint y la capacidad total del equipo de trabajo.
 
@@ -123,15 +115,13 @@ El estudio de viabilidad por rol está orientado a poder observar la capacidad d
 
 ![image](https://github.com/user-attachments/assets/17b14bfb-03b9-4671-a1aa-96b60601c7b3)
 
-
-
 # Estimación del proyecto
 
 Llegados a este punto de la planificación, contamos con una estimación de las horas-esfuerzo requeridas para desarrollar cada una de las historias de usuario, de manera ideal. La suma total de estas horas es 44,75.
 
 Además, se han calculado las horas totales de esfuerzo ideales que tiene cada miembro del equipo. El total de estas horas para dedicarle al proyecto es de 23.2 horas por cada sprint. No obstante, se debe tener en cuenta la suma de horas totales durante la duración del proyecto, el cuál se divide en cuatro sprints. Por ello, las horas de esfuerzo ideales multiplicadas por los cuatro sprints es de 92,8.
 
-Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resultado de 48,05 horas del proyecto que no estarán dedicadas al desarrollo de los requisitos y nos servirían de margen para posibles cambios u obstáculos inesperados.
+Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resultado de 48,05 horas del proyecto que no estarán dedicadas al desarrollo de las historias de usuario y nos servirían de margen para posibles cambios u obstáculos inesperados, teniendo en cuenta que las horas de esfuerzo de las mismas se han estimado como ideales.
 
 # Cálculo de Costes
 
