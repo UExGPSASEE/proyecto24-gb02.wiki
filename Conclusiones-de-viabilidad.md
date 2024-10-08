@@ -109,19 +109,19 @@ Este último sprint cubre mejoras en la interfaz y la experiencia de usuario, en
 # ESTUDIO DE VIABILIDAD
 Para el estudio de la viabilidad se ha hecho uso de la métrica de horas-hombre u horas ideales. El estudio de viabilidad general incluye los requisitos agrupados dentro de cada sprint y la capacidad total del equipo de trabajo.
 
-![image](https://github.com/user-attachments/assets/f44af197-5333-49df-b4f9-5e273b8a41f5)
+![image](https://github.com/user-attachments/assets/4697931d-393a-4ed1-b923-3cf6aee3d654)
 
 El estudio de viabilidad por rol está orientado a poder observar la capacidad de cada miembro del equipo por rol frente a las necesidades de cada historia de usuario.
 
-![image](https://github.com/user-attachments/assets/17b14bfb-03b9-4671-a1aa-96b60601c7b3)
+![image](https://github.com/user-attachments/assets/525e9f42-d03e-4c9f-a6bf-7c3e169504e9)
 
 # Estimación del proyecto
 
-Llegados a este punto de la planificación, contamos con una estimación de las horas-esfuerzo requeridas para desarrollar cada una de las historias de usuario, de manera ideal. La suma total de estas horas es 44,75.
+Llegados a este punto de la planificación, contamos con una estimación de las horas-esfuerzo requeridas para desarrollar cada una de las historias de usuario, de manera ideal. La suma total de estas horas es 44,75. Además, como ya se ha comentado previamente, las horas destinadas a gestión para cada sprint son 6 que, multiplicadas por los cuatro sprints suponen un total 24 horas. Así, las horas ideales, sin tener en cuenta posibles contratiempos o atrasos, son 68,75 horas.
 
-Además, se han calculado las horas totales de esfuerzo ideales que tiene cada miembro del equipo. El total de estas horas para dedicarle al proyecto es de 23.2 horas por cada sprint. No obstante, se debe tener en cuenta la suma de horas totales durante la duración del proyecto, el cuál se divide en cuatro sprints. Por ello, las horas de esfuerzo ideales multiplicadas por los cuatro sprints es de 92,8.
+Además, se han calculado las horas totales de esfuerzo ideales que tiene cada miembro del equipo. El total de estas horas para dedicarle al proyecto es de 36,2 horas por cada sprint. No obstante, se debe tener en cuenta la suma de horas totales durante la duración del proyecto, el cuál se divide en cuatro sprints. Por ello, las horas de esfuerzo ideales multiplicadas por los cuatro sprints es de 144,8.
 
-Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resultado de 48,05 horas del proyecto que no estarán dedicadas al desarrollo de las historias de usuario y nos servirían de margen para posibles cambios u obstáculos inesperados, teniendo en cuenta que las horas de esfuerzo de las mismas se han estimado como ideales.
+Si realizamos la diferencia entre estas dos cifras, nos da un resultado de unas 76 horas del proyecto que no estarán dedicadas al desarrollo de las historias de usuario y nos servirán de margen para posibles cambios u obstáculos inesperados, necesidad de aprender durante el propio desarrollo el funcionamiento de nuevas herramientas (recordemos que estamos en un contexto lectivo en el que el aprendizaje va en paralelo al trabajo) y otros contratiempos comunes en proyectos de este tipo.
 
 # Cálculo de Costes
 ![coste_proyecto](https://github.com/user-attachments/assets/cfae102a-70e0-490a-9742-e45f78b0b6ac)
