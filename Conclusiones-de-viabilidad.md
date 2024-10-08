@@ -126,6 +126,7 @@ Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resulta
 # Cálculo de Costes
 ![coste_proyecto](https://github.com/user-attachments/assets/cfae102a-70e0-490a-9742-e45f78b0b6ac)
 
-El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **5504 €**. Sin embargo, este cálculo está basado en un tiempo máximo ideal disponible para trabajar por cada uno de los miembros. Realizando una planificación en el software "ProjectLibre", habiendo insertado todos los sprints con sus requisitos, y habiendo asignado a cada uno unos recursos con sus horas, muestra un cálculo de los costes de manera más específica. El cálculo de costes se representa mediante una gráfica que se muestra a continuación:
+El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **5504 €**. Sin embargo, este cálculo está basado en un tiempo máximo disponible para trabajar por cada uno de los miembros, es decir, que sería el coste máximo que precisaríamos pagar de ser necesario ocupar el horario completo de nuestros recursos. Esto nos permite hacer una evaluación de la viabilidad del proyecto en un caso extremo.
+Por otra parte, realizando una planificación en el software "ProjectLibre", habiendo insertado todos los sprints con sus historias de usuario y las tareas de gestión específicas, y habiendo asignado a cada uno unos recursos con sus horas, muestra un cálculo de los costes de manera más concreta y, presumiblemente, el coste real del proyecto. El cálculo de costes se representa mediante una gráfica que se muestra a continuación:
 
 ![coste_project_libre](https://github.com/user-attachments/assets/755d3314-c4e7-41b3-b062-5a492c2823d0)
