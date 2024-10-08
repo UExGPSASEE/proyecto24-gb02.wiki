@@ -49,8 +49,8 @@ Usaremos la métrica de **horas-esfuerzo** para calcular la capacidad del equipo
 - **Horas disponibles por iteración**: 13 horas
 - **Horas disponibles para otros proyectos**: 3 horas
 - **Tiempo personal (20%)**: 2 horas
-- **Tiempo de Gestión**: 2 horas
-- **Relación horas-esfuerzo disponible**: 6 horas
+- **Tiempo de Gestión**: 2.5 horas
+- **Relación horas-esfuerzo disponible**: 10.5 horas
 
 ### Amanda Merino Tapia
 
@@ -65,8 +65,8 @@ Usaremos la métrica de **horas-esfuerzo** para calcular la capacidad del equipo
 - **Horas disponibles por iteración**: 14.5 horas
 - **Horas disponibles para otros proyecto**: 3.5 horas
 - **Tiempo personal (20%)**: 2.2 horas
-- **Tiempo de Gestión**: 2 horas
-- **Relación horas-esfuerzo disponible**: 6.8 horas
+- **Tiempo de Gestión**: 2.5 horas
+- **Relación horas-esfuerzo disponible**: 11.3 horas
 
 ### Jaime Masa Pastor
 
@@ -81,8 +81,8 @@ Usaremos la métrica de **horas-esfuerzo** para calcular la capacidad del equipo
 - **Horas disponibles por iteración**: 10 horas
 - **Horas disponibles para otros proyecto**: 2 horas
 - **Tiempo personal (20%)**: 1.6 horas
-- **Tiempo de Gestión**: 2 horas
-- **Relación horas-esfuerzo disponible**: 4.4 horas
+- **Tiempo de Gestión**: 1 horas
+- **Relación horas-esfuerzo disponible**: 7.4 horas
 
 ### Alexis Sancho Garrido
 
@@ -97,5 +97,5 @@ Usaremos la métrica de **horas-esfuerzo** para calcular la capacidad del equipo
 - **Horas disponibles por iteración**: 19 horas
 - **Horas disponibles para otros proyecto**: 10 horas
 - **Tiempo personal (20%)**: 2 horas
-- **Tiempo de Gestión**: 2 horas
-- **Relación horas-esfuerzo disponible**: 6 horas
+- **Tiempo de Gestión**: 0 horas
+- **Relación horas-esfuerzo disponible**: 7 horas
