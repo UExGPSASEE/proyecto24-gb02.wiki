@@ -124,13 +124,8 @@ Además, se han calculado las horas totales de esfuerzo ideales que tiene cada m
 Por tanto, si realizamos la diferencia entre estas dos cifras, nos da un resultado de 48,05 horas del proyecto que no estarán dedicadas al desarrollo de las historias de usuario y nos servirían de margen para posibles cambios u obstáculos inesperados, teniendo en cuenta que las horas de esfuerzo de las mismas se han estimado como ideales.
 
 # Cálculo de Costes
+![coste_proyecto](https://github.com/user-attachments/assets/cfae102a-70e0-490a-9742-e45f78b0b6ac)
 
-| **Rol**               | **Horas-esfuerzo disponibles** | **Coste/Hora (€)** | **Coste total para 4 sprints (€)** |
-|-----------------------|-------------------------------|--------------------|------------------------------------|
-| **Product Owner**      | 6                             | 50                 | 1200                              |
-| **Scrum Master**       | 6.8                            | 40                 | 1088                              |
-| **Desarrollador Senior**| 4.4                            | 35                 | 616                              |
-| **Desarrollador Junior**| 6                           | 20                 | 480                                |
-| **Total**              | 23.2                            | 145                | **3384**                          |
+El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **5504 €**. Sin embargo, este cálculo está basado en un tiempo máximo ideal disponible para trabajar por cada uno de los miembros. Realizando una planificación en el software "ProjectLibre", habiendo insertado todos los sprints con sus requisitos, y habiendo asignado a cada uno unos recursos con sus horas, muestra un cálculo de los costes de manera más específica. El cálculo de costes se representa mediante una gráfica que se muestra a continuación:
 
-El coste total del proyecto, basado en 4 sprints de desarrollo y la disponibilidad de los roles involucrados, es de **3384 €**.
+![coste_project_libre](https://github.com/user-attachments/assets/755d3314-c4e7-41b3-b062-5a492c2823d0)
