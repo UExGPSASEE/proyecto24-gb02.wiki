@@ -99,3 +99,20 @@ Usaremos la métrica de **horas-esfuerzo** para calcular la capacidad del equipo
 - **Tiempo personal (20%)**: 2 horas
 - **Tiempo de Gestión**: 0 horas
 - **Relación horas-esfuerzo disponible**: 7 horas
+
+# DEFINICIÓN DE LA PLANIFICACIÓN ADAPTADA AL PROCESO
+
+- **Sprint**: Los sprints son bloques de tiempo en los que se crean incrementos del producto para desarrollar poco a poco una versión entregable y funcional del mismo. En un proyecto comercial, los sprints durarían como máximo un mes, pero en nuestro caso serán de una semana aproximadamente, al tener que desarrollar un proyecto de dimensiones más reducidas.
+
+- **Reunión de planificación del Sprint (Sprint Planning Meeting)**: Estas reuniones se realizan al comienzo de cada sprint para designar los objetivos a desarrollar durante el mismo, así como su forma de consecución. De esta forma, se sabrá cuántas funcionalidades pueden hacerse correctamente por bloque de tiempo, definiendo así la capacidad de trabajo del equipo. En nuestro caso, sí podremos implementar estas reuniones al comienzo de cada sprint.
+
+- **Scrum diario (Daily Scrum)**: En este tipo de reuniones se chequea el progreso diario del equipo, así como se revisan los obstáculos que han tenido en la realización de tareas y se proporcionan posibles soluciones a estos problemas por parte del resto del equipo. En nuestro caso no nos es posible implementar las reuniones diariamente, sino que se pueden tratar en reuniones esporádicas (cada 2-3 días) en su lugar.
+
+- **Revisión del Sprint (Sprint Review)**: Son reuniones concertadas al final de cada sprint en las que se chequea la funcionalidad del incremento de trabajo realizado, así como se habla de los problemas surgidos a raíz de desarrollar los problemas y se determinan las tareas a concluir durante el próximo sprint. En nuestro caso, al delimitar los sprints por semanas, se haría esta reunión semanalmente.
+
+- **Retrospectiva del Sprint (Sprint Retrospective)**: En estas reuniones se proponen e implementan mejoras para el próximo sprint. En nuestro caso, estas reuniones se harían junto con las anteriores, unificando el tiempo de ambas en aproximadamente 1 ó 2 horas, ya que los sprints se darían semanalmente.
+
+- **Product Backlog**: Es la lista de tareas que son necesarias en el proyecto. Están definidas por el Product Owner y evoluciona a lo largo del proyecto con funcionalidades, mejoras y requisitos nuevos. Se ordena por prioridad o complejidad de tareas. En nuestro caso, este artefacto difícilmente será expandido, ya que el proyecto no tiene una meta comercial y no es necesario que se añada más de lo que ya se tiene planificado en un principio.
+
+- **Sprint Backlog**: Es el conjunto de tareas del Product Backlog que se seleccionan para un sprint, es decir, el incremento de trabajo del proyecto para cada bloque de tiempo del que este dispone. En ocasiones, puede eliminarse alguna tarea de esta pila, ya que pueden ser consideradas innecesarias o pueden demorarse hacia el sprint siguiente, alargando también la longitud temporal del proyecto. En nuestro caso, cada Sprint Backlog constará de las tareas de una historia de usuario a cada vez, ya que el desarrollo del proyecto debe hacerse en un mes y disponemos de 4 historias de usuario.
+
