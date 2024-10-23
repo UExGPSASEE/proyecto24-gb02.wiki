@@ -2,7 +2,9 @@
 
 El proyecto consiste en el desarrollo de una plataforma de contenido donde los usuarios pueden registrarse, visualizar películas o series, interactuar con el contenido mediante diversas funcionalidades (por ejemplo, marcar “me gusta”, obtener recomendaciones, etc.), y donde los administradores tienen el control sobre la gestión del catálogo.
 
-A continuación, se presenta una estimación de las horas-esfuerzo necesarias para completar los diferentes requisitos de usuarios y administradores, divididos en los épicos, así como el coste total del proyecto basado en el esfuerzo de los roles involucrados.
+Un aspecto esencial a la hora de desarrollar este proyecto es establecer una estimación de las horas-esfuerzo que pueden suponer las diferentes historias de usuario definidas en nuestro product backlog para poder hacer un cálculo aproximado de sus costes en cuanto a su desarrollo a nivel de programación. Para establecer estas estimaciones, el equipo de trabajo al completo se reunió para aportar su punto de vista sobre el posible tiempo que podríamos requerir para implementar cada historia de usuario, ya que la tecnología utilizada era previamente conocida, y se alcanzó un consenso durante dicha reunión. 
+
+A continuación, se presenta dicha estimación de las horas-esfuerzo necesarias de nuestras historias de usuario, organizadas por epics, así como el coste total del proyecto basado en el esfuerzo de los roles involucrados.
 
 
 ## E1. Gestionar los contenidos
