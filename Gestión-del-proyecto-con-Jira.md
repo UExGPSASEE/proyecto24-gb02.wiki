@@ -8,3 +8,7 @@ En nuestro equipo, la distribución del trabajo en Jira se ha organizado de la s
 - Finalmente, se hizo una reunión de todo el equipo donde se revisó todo el trabajo realizado en Jira, se hicieron los ajustes pertinentes y se preparó la entrega definitiva.
 
 Este proceso ha permitido estructurar el proyecto de forma eficiente, facilitando la asignación de tareas y el seguimiento del progreso en la plataforma.
+
+### Consideraciones y decisiones sobre Jira
+* A la hora de asignar los recursos, se han creado equipos de trabajo. Estos son _Manegement_, que incluye Project Owner y Scrum Master; _Project Control_, con Project Owner, Scrum Master y Desarrollador Senior; y por úlimo _Project Develpment_, que aglutina al Scrum Master, al Desarrollador Senior y al Desarrollador Junior. **Sin embargo**, lo anteriormente comentado sólo es posible como un campo dentro del elemento (tanto Incidencias como Historias); la asignación en Jira como tal se produce unívocamente, pudiendo elegir solo un miembro del equipo. Es así que hemos tomado la **decisión** de que **el miembro del equipo que más horas desempeña es el asignado**.
+
