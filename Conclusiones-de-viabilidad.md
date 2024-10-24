@@ -59,9 +59,9 @@ Además, esto nos permite determinar con mayor facilidad, debido a problemas de 
 
 Los niveles de prioridad que hemos establecido y las razones de su asignación son:
 
-* Alta. Aquellas historias de usuario que sean esenciales para proceder con la implementación de nuestro proyecto, es decir, aquellas que en el apartado anterior no dependan de nada pero tengas multitud de historias dependientes de ellas. Aquí incluiríamos también las tareas que estén totalmente libres de relaciones que, en nuestro caso, son las relacionadas con la interfaz, ya que precisamos de esta para que el usuario pueda interactuar fácilmente con nuestro producto
-* Media. Las historias de usuario que dependan de pocas tareas, pero sean necesarias para la implementación de otras.
-* Baja. Aquellas historias que dependan de otras, pero sin ser necesarias para continuar el desarrollo. Podrían llegar a desecharse de considerar que no añaden valor a las historias de usuario de las que dependen y ver que el tiempo o los costes se podrían exceder de considerarlas.
+* **Alta**. Aquellas historias de usuario que sean esenciales para proceder con la implementación de nuestro proyecto, es decir, aquellas que en el apartado anterior no dependan de nada pero tengas multitud de historias dependientes de ellas. Aquí incluiríamos también las tareas que estén totalmente libres de relaciones que, en nuestro caso, son las relacionadas con la interfaz, ya que precisamos de esta para que el usuario pueda interactuar fácilmente con nuestro producto
+* **Media**. Las historias de usuario que dependan de pocas tareas, pero sean necesarias para la implementación de otras.
+* **Baja**. Aquellas historias que dependan de otras, pero sin ser necesarias para continuar el desarrollo. Podrían llegar a desecharse de considerar que no añaden valor a las historias de usuario de las que dependen y ver que el tiempo o los costes se podrían exceder de considerarlas.
 
 ## Sprint 1 - Prioridad en funcionalidades de administración básicas
 Este sprint incluye las funcionalidades más básicas y esenciales para el administrador, ya que las operaciones como agregar, editar y eliminar contenido son esenciales para que el sistema tenga datos que puedan ser visualizados por los usuarios.
@@ -116,6 +116,21 @@ Para el estudio de la viabilidad se ha hecho uso de la métrica de horas-hombre 
 El estudio de viabilidad por rol está orientado a poder observar la capacidad de cada miembro del equipo por rol frente a las necesidades de cada historia de usuario.
 
 ![image](https://github.com/user-attachments/assets/525e9f42-d03e-4c9f-a6bf-7c3e169504e9)
+
+# CARGA DE TRABAJO
+En las siguientes gráficas podemos observar la distribución de la carga de trabajo por cada rol, en base a la asignación de los recursos, desde el software ProjectLibre.
+
+![histograma_PO](https://github.com/user-attachments/assets/89bc91a9-cb25-4998-a424-833755f71ec1)
+_Histograma project owner_
+
+![histograma_SM](https://github.com/user-attachments/assets/18f8f3ea-dd63-4e11-aa72-82c9ec66fb26)
+_Histograma scrum master_
+
+![histograma_DS](https://github.com/user-attachments/assets/c6d35039-06f2-407b-8eba-405878224a69)
+_Histograma desarrollador senior_
+
+![histograma_DJ](https://github.com/user-attachments/assets/73f1523d-fd41-48d0-818e-9fbcade0baf2)
+_Histograma desarrollador junior_
 
 # Estimación del proyecto
 
