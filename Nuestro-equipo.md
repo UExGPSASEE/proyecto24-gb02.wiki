@@ -100,7 +100,7 @@ Usaremos la métrica de **horas-esfuerzo** para calcular la capacidad del equipo
 - **Tiempo de Gestión**: 0 horas
 - **Relación horas-esfuerzo disponible**: 7 horas
 
-# Carga de trabajo
+# CARGA DE TRABAJO
 En las siguientes gráficas podemos observar la distribución de la carga de trabajo por cada rol, en base a la asignación de los recursos.
 
 ![histograma_PO](https://github.com/user-attachments/assets/89bc91a9-cb25-4998-a424-833755f71ec1)
