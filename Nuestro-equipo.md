@@ -100,6 +100,21 @@ Usaremos la métrica de **horas-esfuerzo** para calcular la capacidad del equipo
 - **Tiempo de Gestión**: 0 horas
 - **Relación horas-esfuerzo disponible**: 7 horas
 
+# Carga de trabajo
+En las siguientes gráficas podemos observar la distribución de la carga de trabajo por cada rol, en base a la asignación de los recursos.
+
+![histograma_PO](https://github.com/user-attachments/assets/89bc91a9-cb25-4998-a424-833755f71ec1)
+_Histograma project owner_
+
+![histograma_SM](https://github.com/user-attachments/assets/18f8f3ea-dd63-4e11-aa72-82c9ec66fb26)
+_Histograma scrum master_
+
+![histograma_DS](https://github.com/user-attachments/assets/c6d35039-06f2-407b-8eba-405878224a69)
+_Histograma desarrollador senior_
+
+![histograma_DJ](https://github.com/user-attachments/assets/73f1523d-fd41-48d0-818e-9fbcade0baf2)
+_Histograma desarrollador junior_
+
 # DEFINICIÓN DE LA PLANIFICACIÓN ADAPTADA AL PROCESO
 
 - **Sprint**: Los sprints son bloques de tiempo en los que se crean incrementos del producto para desarrollar poco a poco una versión entregable y funcional del mismo. En un proyecto comercial, los sprints durarían como máximo un mes, pero en nuestro caso serán de una semana aproximadamente, al tener que desarrollar un proyecto de dimensiones más reducidas.
