@@ -1,4 +1,6 @@
-**Jira** es una plataforma ampliamente utilizada para la gestión de proyectos, especialmente en entornos que siguen metodologías ágiles como Scrum. Permite a los equipos planificar, rastrear y gestionar su trabajo mediante la creación de "issues" que pueden ser categorizados en diferentes tipos, como épicos, historias de usuario, tareas y subtareas, que será el formato que nosotros seguiremos.
+# Distribución del trabajo y estructuración del proyecto.
+
+**Jira** es una plataforma ampliamente utilizada para la gestión de proyectos, especialmente en entornos que siguen metodologías ágiles como Scrum. Permite a los equipos planificar, rastrear y gestionar su trabajo mediante la creación de _issues_ que pueden ser categorizados en diferentes tipos, como épicos, historias de usuario, tareas y subtareas, que será el formato que nosotros seguiremos.
 
 En nuestro equipo, la distribución del trabajo en Jira se ha organizado de la siguiente manera:
 
@@ -10,6 +12,12 @@ En nuestro equipo, la distribución del trabajo en Jira se ha organizado de la s
 Este proceso ha permitido estructurar el proyecto de forma eficiente, facilitando la asignación de tareas y el seguimiento del progreso en la plataforma.
 
 ### Consideraciones y decisiones sobre Jira
-* A la hora de asignar los recursos, se han creado equipos de trabajo. Estos son _Manegement_, que incluye Project Owner y Scrum Master; _Project Control_, con Project Owner, Scrum Master y Desarrollador Senior; y por úlimo _Project Develpment_, que aglutina al Scrum Master, al Desarrollador Senior y al Desarrollador Junior. **Sin embargo**, lo anteriormente comentado sólo es posible como un campo dentro del elemento (tanto Incidencias como Historias); la asignación en Jira como tal se produce unívocamente, pudiendo elegir solo un miembro del equipo. Es así que hemos tomado la **decisión** de que **el miembro del equipo que más horas desempeña es el asignado**.
+* A la hora de asignar los recursos, se han creado equipos de trabajo. Estos son _'Management'_, que incluye _Project Owner_ y _Scrum Master_; _'Project Control'_, con _Project Owner_, _Scrum Master_ y Desarrollador Senior; y por último _'Project Development'_, que aglutina al _Scrum Master_, al Desarrollador Senior y al Desarrollador Junior. **Sin embargo**, lo anteriormente comentado sólo es posible como un campo dentro del elemento (tanto Incidencias como Historias); la asignación en Jira como tal se produce unívocamente, pudiendo elegir solo un miembro del equipo. Es así que hemos tomado la **decisión** de que **el miembro del equipo que más horas desempeña es el asignado**.
 
 * Se pusieron las dependencias de las subtareas de forma que no puedan realizarse las propias de una historia de usuario posterior a las que ya se están haciendo en ese momento (p. ej., si se está realizando la implementación de una subtarea de la HU1.1, no puede realizarse ninguna de la HU1.2, obligando así a realizar el trabajo de forma secuencial). De esta manera, las subtareas de cada historia de usuario "heredan" de su predecesora.
+
+# Estrategia de migración de datos desde ProjectLibre
+
+Para trasladar las tareas desde una aplicación local (como es ProjectLibre) a una compartida (como es Jira, que trabaja en línea y cuyos usuarios pueden operar con las tareas de manera óptima y adaptativa), es necesario explicar el proceso de migración de historias de usuario, _epics_ y _sprints_ a esta última. En primer lugar se anotan todas las historias de usuario, así como las reuniones de cada _sprint_, para posteriormente ordenar cada una de las tareas en el incremento de trabajo que corresponda. Por último, se definen los tiempos de cada tarea y la duración de las mismas.
+
+NOTA: Al existir un desfase de tres semanas desde el momento de definir las fechas de las tareas y _sprints_ hasta el inicio de estos, se han desplazado dichos elementos en el mismo lapso, es decir, si el primer _sprint_ comenzaba anteriormente el día 7 de octubre ahora lo hace el día 28 del mismo mes. A su vez, se han desplazado de manera subsecuente todas las tareas posteriores, finalizando el día 22 de noviembre lo que antes acababa el día 1.
