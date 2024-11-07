@@ -140,6 +140,10 @@ Además, se han calculado las horas totales de esfuerzo ideales que tiene cada m
 
 Si realizamos la diferencia entre estas dos cifras, nos da un resultado de unas 76 horas del proyecto que no estarán dedicadas al desarrollo de las historias de usuario y nos servirán de margen para posibles cambios u obstáculos inesperados, necesidad de aprender durante el propio desarrollo el funcionamiento de nuevas herramientas (recordemos que estamos en un contexto lectivo en el que el aprendizaje va en paralelo al trabajo) y otros contratiempos comunes en proyectos de este tipo.
 
+# Gráfica de trabajo. Diagrama de Gantt.
+En la siguiente imagen podemos ver el diagrama que justifica el trabajo realizado.
+![image](https://github.com/user-attachments/assets/2b0d60af-9b22-444e-9351-a33ce0f2033e) 
+
 # Cálculo de Costes
 ![coste_proyecto](https://github.com/user-attachments/assets/cfae102a-70e0-490a-9742-e45f78b0b6ac)
 
