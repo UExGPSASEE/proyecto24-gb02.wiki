@@ -142,6 +142,7 @@ Si realizamos la diferencia entre estas dos cifras, nos da un resultado de unas 
 
 # Gráfica de trabajo. Diagrama de Gantt.
 En la siguiente imagen podemos ver el diagrama que justifica el trabajo realizado.
+
 ![image](https://github.com/user-attachments/assets/2b0d60af-9b22-444e-9351-a33ce0f2033e) 
 
 # Cálculo de Costes
