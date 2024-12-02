@@ -18,9 +18,9 @@ Bienvenidos al repositorio oficial del proyecto **StreamFlix, S.A.**, una plataf
 - **Introducción a la compañía**: Información general sobre nuestra compañía y sus trabajadores.
 - **Idea del proyecto**: Descripción de nuestra idea, sus métricas de éxito y los supuestos que sientan las bases de su desarrollo.
 - **Nuestro equipo**: Detalles sobre el proceso de desarrollo que aplicaremos, la capacidad de nuestro equipo y cómo adaptaremos este proceso a nuestras necesidades.
-- **Product Backlong**: Definición de los Epics y las historias de usuario, así como más información relevante sobre nuestro producto.
+- **Product Backlog**: Definición de los Epics y las historias de usuario, así como más información relevante sobre nuestro producto.
 - **Conclusiones de viabilidad**: Estimaciones temporales y económicas de nuestro proyecto.
 - **Gestión del proyecto con Jira**: Uso de la aplicación de planificación de proyectos Jira y decisiones tomadas para gestionar el proyecto.
-- **GIT e integración contínua**: Uso de la _software_ de control de versiones GIT e incorporación de todas las herramientas que sostienen la gestión e implementación del proyecto.
+- **GIT e integración continua**: Uso del _software_ de control de versiones GIT e incorporación de todas las herramientas que sostienen la gestión e implementación del proyecto.
 
 ¡Gracias por visitar nuestra wiki y esperamos que encuentres útil la información!
