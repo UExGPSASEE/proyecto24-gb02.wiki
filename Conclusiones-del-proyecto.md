@@ -1,0 +1,38 @@
+A la hora de determinar el éxito o fracaso de un proyecto, se deben tener en cuenta: los objetivos alcanzados, los requisitos completados cumpliendo sus criterios de aceptación, cuánto se hayan respetado los plazos estipulados y si ha habido o no un aumento con respecto al presupuesto destinado durante la planificación inicial. En este apartado, tras haber completado el desarrollo del producto, vamos a realizar este análisis.
+
+# Objetivos y requisitos logrados
+En la [bienvenida a nuestro proyecto](https://github.com/UExGPSASEE/proyecto24-gb02/wiki), definimos claramente nuestros tres objetivos fundamentales. ¿Se han cumplido dichos objetivos?
+
+En cuanto a los objetivos respecto a la plataforma Streamflix, nuestro producto ofrece la posibilidad de añadir, editar y eliminar tanto películas como series, así como subtítulos y doblajes y otros atributos importantes vinculados al contenido multimedia. Esto permite ofrecer una amplia variedad de contenidos, ya que siempre podrán incluirse nuevos elementos.
+
+Además, las interacciones como dar me gusta, guardar contenidos para verlos más tarde o que se añadan al historial del usuario que haya iniciado sesión permiten generar recomendaciones personalizadas en función del género o los géneros predilectos del mismo, así como las tendencias generales teniendo en cuenta el uso de todos los usuarios registrados.
+
+Finalmente, la posibilidad de dar me gusta mencionada anteriormente permite al usuario tener una lista de contenidos favoritos a la que, desde su perfil, podrá acceder en todo momento.
+
+En segundo lugar, respecto a las buenas prácticas siguiendo SCRUM, y a pesar de que, como veremos más adelante, los plazos y presupuestos no se han cumplido adecuadamente, todo el proceso de desarrollo ha sido seguido lo más fielmente posible. La mejor demostración es toda la documentación incluida en nuestra wiki en sí, donde se ha seguido de principio a fin todo el desarrollo del proyecto, desde el _project grooming_ hasta las conclusiones de esta misma página. Esto último está relacionado con el tercer y último objetivo, que consistía en documentar todo el proceso a lo largo de las iteraciones, que, como se ha mencionado, se ha logrado.
+
+Podríamos concluir que, salvo los detalles que se explicarán más adelante, hemos logrado cumplir con los objetivos establecidos al comienzo de nuestro proyecto.
+
+# Cumplimiento de plazos
+Como hemos estudiado a lo largo de la asignatura de GPS, el cumplimiento de los plazos de entrega y la correcta planificación son aspectos clave que determinan el éxito o fracaso de un proyecto. Esto ha sido algo que hemos podido comprobar de primera mano.
+
+En nuestro proyecto, no se han podido cumplir los plazos establecidos en numerosas ocasiones y, a riesgo de dejar patente esta falta de organización y de cumplimiento de las planificaciones que, ciertamente, sí se hicieron, hemos querido extraer un aprendizaje.
+
+Una planificación, aun siendo perfecta y realista, no hace nada si no se sigue como es debido. En nuestro caso, los fallos en este aspecto han resultado en revisiones innecesarias que han alargado aún más la finalización de diferentes tareas y, en el último sprint, el hecho de ver cada vez más cerca la fecha de entrega y ver los plazos estipulados por nosotros mismos no cumplidos llevó a trabajar en ocasiones en paralelo y con una comunicación intermitente. A pesar de todo esto, hemos logrado sobreponernos a la situación y hacer un proyecto del que sentirnos lo más orgullosos posibles y los fallos cometidos han servido de lección en este aspecto. 
+
+# Costes finales del proyecto
+La mejor manera de ver el resultado de los problemas en la organización mencionados es hacer un análisis de los costes finales del proyecto.
+
+Como se vio en las [conclusiones de viabilidad](https://github.com/UExGPSASEE/proyecto24-gb02/wiki/Conclusiones-de-viabilidad), el presupuesto estimado para el proyecto según ProjectLibre era de 2.478,13 €.
+
+Sin embargo, si tenemos en cuenta las horas de trabajo reales dedicadas de cada uno de los miembros del equipo, que ha quedado registrado en Jira, y el coste/hora definido en su momento:
+
+* **Product Owner**. 40 horas * 50€/hora = 2000€ finalmente
+
+* **Scrum Master**. (16, pero no ha puesto todo) * 40€/hora = 
+
+* **Desarrollador Senior**.
+
+* **Desarrollador Junior**.
+
+Estos datos suponen un coste total final del proyecto de ** €**.
