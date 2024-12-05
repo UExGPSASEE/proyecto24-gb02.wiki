@@ -31,7 +31,7 @@ Sin embargo, si tenemos en cuenta las horas de trabajo reales dedicadas de cada 
 
 * **Scrum Master**. (16, pero no ha puesto todo) * 40€/hora = 
 
-* **Desarrollador Senior**.
+* **Desarrollador Senior**. 22 horas * 35€/hora = 770€ finalmente
 
 * **Desarrollador Junior**.
 
