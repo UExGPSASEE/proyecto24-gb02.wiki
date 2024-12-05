@@ -34,12 +34,14 @@ Como se vio en las [conclusiones de viabilidad](https://github.com/UExGPSASEE/pr
 
 Sin embargo, si tenemos en cuenta las horas de trabajo reales dedicadas de cada uno de los miembros del equipo, que ha quedado registrado en Jira, y el coste/hora definido en su momento:
 
-* **Product Owner**. 40 horas * 50 €/hora = 2000 € finalmente
+* **Product Owner**. 40 horas * 50 €/hora = 2000 €
 
-* **Scrum Master**. 27 horas * 40 €/hora = 1080 € finalmente
+* **Scrum Master**. 27 horas * 40 €/hora = 1080 €
 
-* **Desarrollador Senior**. 22 horas * 35 €/hora = 770 € finalmente
+* **Desarrollador Senior**. 22 horas * 35 €/hora = 770 €
 
-* **Desarrollador Junior**.
+* **Desarrollador Junior**. 52 horas * 20 €/hora = 1040 €
 
-Estos datos suponen un coste total final del proyecto de ** €**.
+Estos datos suponen un coste total final del proyecto de **4.890 €**.
+
+Como se puede observar, el presupuesto establecido por ProjectLibre ha sido superado enormemente debido a los retrasos y las estimaciones en la duración/complejidad de ciertos requisitos excesivamente optimistas. Sin embargo, no se ha llegado a sobrepasar el presupuesto máximo establecido con los cálculos máximos de la hoja de Excel, por lo que podríamos decir que, a pesar del claro efecto negativo de la inadecuada organización, se ha podido cumplir lo requerido sin exceder los límites impuestos inicialmente.
