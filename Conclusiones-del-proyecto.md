@@ -1,6 +1,9 @@
 A la hora de determinar el éxito o fracaso de un proyecto, se deben tener en cuenta: los objetivos alcanzados, los requisitos completados cumpliendo sus criterios de aceptación, cuánto se hayan respetado los plazos estipulados y si ha habido o no un aumento con respecto al presupuesto destinado durante la planificación inicial. En este apartado, tras haber completado el desarrollo del producto, vamos a realizar este análisis.
 
 # Objetivos y requisitos logrados
+
+## Objetivos del proyecto
+
 En la [bienvenida a nuestro proyecto](https://github.com/UExGPSASEE/proyecto24-gb02/wiki), definimos claramente nuestros tres objetivos fundamentales. ¿Se han cumplido dichos objetivos?
 
 En cuanto a los objetivos respecto a la plataforma Streamflix, nuestro producto ofrece la posibilidad de añadir, editar y eliminar tanto películas como series, así como subtítulos y doblajes y otros atributos importantes vinculados al contenido multimedia. Esto permite ofrecer una amplia variedad de contenidos, ya que siempre podrán incluirse nuevos elementos.
@@ -13,12 +16,16 @@ En segundo lugar, respecto a las buenas prácticas siguiendo SCRUM, y a pesar de
 
 Podríamos concluir que, salvo los detalles que se explicarán más adelante, hemos logrado cumplir con los objetivos establecidos al comienzo de nuestro proyecto.
 
+## Requisitos y criterios de satisfacción
+
+
+
 # Cumplimiento de plazos
 Como hemos estudiado a lo largo de la asignatura de GPS, el cumplimiento de los plazos de entrega y la correcta planificación son aspectos clave que determinan el éxito o fracaso de un proyecto. Esto ha sido algo que hemos podido comprobar de primera mano.
 
 En nuestro proyecto, no se han podido cumplir los plazos establecidos en numerosas ocasiones y, a riesgo de dejar patente esta falta de organización y de cumplimiento de las planificaciones que, ciertamente, sí se hicieron, hemos querido extraer un aprendizaje.
 
-Una planificación, aun siendo perfecta y realista, no hace nada si no se sigue como es debido. En nuestro caso, los fallos en este aspecto han resultado en revisiones innecesarias que han alargado aún más la finalización de diferentes tareas y, en el último sprint, el hecho de ver cada vez más cerca la fecha de entrega y ver los plazos estipulados por nosotros mismos no cumplidos llevó a trabajar en ocasiones en paralelo y con una comunicación intermitente. A pesar de todo esto, hemos logrado sobreponernos a la situación y hacer un proyecto del que sentirnos lo más orgullosos posibles y los fallos cometidos han servido de lección en este aspecto. 
+Una planificación, aun siendo perfecta y realista, no hace nada si no se sigue como es debido. En nuestro caso, los fallos en este aspecto han resultado en revisiones innecesarias que han alargado aún más la finalización de diferentes tareas y, en el último sprint, el hecho de ver cada vez más cerca la fecha de entrega y ver los plazos estipulados por nosotros mismos no cumplidos llevó a trabajar en ocasiones en paralelo y con una comunicación intermitente. A pesar de todo esto, hemos logrado sobreponernos a la situación y hacer un proyecto del que sentirnos lo más orgullosos posibles y los fallos cometidos han servido de lección en este aspecto.
 
 # Costes finales del proyecto
 La mejor manera de ver el resultado de los problemas en la organización mencionados es hacer un análisis de los costes finales del proyecto.
@@ -27,11 +34,11 @@ Como se vio en las [conclusiones de viabilidad](https://github.com/UExGPSASEE/pr
 
 Sin embargo, si tenemos en cuenta las horas de trabajo reales dedicadas de cada uno de los miembros del equipo, que ha quedado registrado en Jira, y el coste/hora definido en su momento:
 
-* **Product Owner**. 40 horas * 50€/hora = 2000€ finalmente
+* **Product Owner**. 40 horas * 50 €/hora = 2000 € finalmente
 
-* **Scrum Master**. (16, pero no ha puesto todo) * 40€/hora = 
+* **Scrum Master**. 27 horas * 40 €/hora = 1080 € finalmente
 
-* **Desarrollador Senior**. 22 horas * 35€/hora = 770€ finalmente
+* **Desarrollador Senior**. 22 horas * 35 €/hora = 770 € finalmente
 
 * **Desarrollador Junior**.
 
