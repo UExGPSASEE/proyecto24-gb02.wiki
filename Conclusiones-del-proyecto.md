@@ -18,7 +18,20 @@ Podríamos concluir que, salvo los detalles que se explicarán más adelante, he
 
 ## Requisitos y criterios de satisfacción
 
+Para este apartado, separaremos el contenido por _Epics_ e historias de usuario para que, siguiendo la página del [Product Backlog](https://github.com/UExGPSASEE/proyecto24-gb02/wiki/Product-Backlog) que se definió en su momento, el lector pueda hacer por sí mismo la comparativa y hacer un seguimiento de las conclusiones a las que lleguemos.
 
+### Épico 1: Gestionar los contenidos multimedia de la plataforma
+El único criterio definido en este _Epic_ que no hemos implementado como tal es, en la historia de usuario 1.5, la búsqueda y el filtrado de contenido por géneros. Sin embargo, en su lugar hemos dispuesto que la pantalla principal, con el historial del usuario, las tendencias y recomendaciones, muestre también directamente todos los contenidos por géneros. Así, cumplimos con este aspecto de una forma más directa, visible e intuitiva.
+
+Por tanto, podríamos concluir que todas las condiciones de satisfacción de este _Epic_ han sido cumplimentados.
+
+### Épico 2: Gestionar los usuarios y sus perfiles
+
+
+### Épico 3: Gestionar recomendaciones y otras interacciones de los usuarios con el contenido
+
+
+### Épico 4: Desarrollar una interfaz accesible
 
 # Cumplimiento de plazos
 Como hemos estudiado a lo largo de la asignatura de GPS, el cumplimiento de los plazos de entrega y la correcta planificación son aspectos clave que determinan el éxito o fracaso de un proyecto. Esto ha sido algo que hemos podido comprobar de primera mano.
