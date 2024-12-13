@@ -50,7 +50,7 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
   - El administrador puede asignar un género a cada película o serie.
   - Los géneros asignados se muestran en la página de detalles y permiten filtrar el contenido en el catálogo.
   - Los usuarios pueden navegar por géneros desde una página de categorías.
-  - El sistema permite agregar y eliminar etiquetas personalizadas.
+  - El sistema permite agregar y eliminar estos géneros manualmente.
 
 - **HU1.6**: Como administrador, quiero poder gestionar temporadas y capítulos para organizar las series de manera estructurada.
 
