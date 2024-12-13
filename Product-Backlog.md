@@ -75,7 +75,6 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
   **Condiciones de aceptación**:
   - El formulario de registro solicita correo electrónico y contraseña.
   - El sistema valida el correo para verificar si ya está registrado.
-  - Tras el registro exitoso, el usuario recibe un correo de confirmación.
   - El usuario puede iniciar sesión inmediatamente después de registrarse.
 
 - **HU2.2**: Como usuario, quiero iniciar sesión en la plataforma usando mis credenciales para acceder a mi cuenta.
