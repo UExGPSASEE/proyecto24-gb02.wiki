@@ -17,8 +17,8 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
 
   **Condiciones de aceptación**:
   - El administrador puede acceder a un formulario para agregar contenido nuevo.
-  - El formulario incluye campos como título, descripción, duración, género, elenco, imagen y enlace de reproducción.
-  - Al enviar el formulario, el nuevo contenido aparece en el catálogo disponible para los usuarios si se ha marcado como disponible.
+  - El formulario incluye campos como título, descripción, duración, género y elenco.
+  - Al enviar el formulario, el nuevo contenido aparece en el catálogo disponible para los usuarios.
   - El sistema confirma la adición exitosa del contenido con un mensaje.
 
 - **HU1.2**: Como administrador, quiero poder editar la información de una película o serie para mantener el catálogo actualizado.
@@ -27,7 +27,6 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
   - El administrador puede seleccionar una película o serie existente desde una lista o buscador.
   - Al seleccionar, se abre un formulario relleno con la información actual.
   - El administrador puede modificar cualquier campo y guardar los cambios.
-  - El administrador puede marcar o desmarcar la visibilidad del contenido en el catálogo.
   - Al guardar, la actualización se refleja inmediatamente en el catálogo y en la información que ven los usuarios.
   - El sistema confirma la edición exitosa con un mensaje.
 
@@ -35,15 +34,14 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
 
   **Condiciones de aceptación**:
   - El administrador puede seleccionar contenido desde una lista o buscador.
-  - El sistema muestra un mensaje de confirmación antes de eliminar el contenido.
-  - Al confirmar, el contenido se elimina completamente de la base de datos del sistema.
+  - El contenido se elimina completamente de la base de datos del sistema.
   - El sistema confirma la eliminación con un mensaje.
 
 - **HU1.4**: Como usuario, quiero ver información detallada de una película o serie, como su descripción, duración, elenco y género, para elegir qué ver.
 
   **Condiciones de aceptación**:
   - Al hacer clic en una película o serie desde el catálogo, se muestra una página de detalles.
-  - La página incluye título, descripción, duración, elenco, género, y un botón para reproducir.
+  - La página incluye título, descripción, duración, elenco y género.
   - El usuario puede ver la imagen del cartel de la película/serie.
 
 - **HU1.5**: Como administrador, quiero poder categorizar el contenido por géneros para que los usuarios puedan navegar por categorías.
@@ -58,7 +56,7 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
 
   **Condiciones de aceptación**:
   - El administrador puede crear nuevas temporadas y agregar capítulos a una serie.
-  - Los capítulos incluyen título, número de episodio, duración y fecha de lanzamiento.
+  - Los capítulos incluyen título, número de episodio y duración.
   - Los usuarios ven la estructura de temporadas y capítulos organizados en la página de detalles de la serie.
 
 - **HU1.7**: Como administrador, quiero asociar actores y directores a cada película o serie, para que los usuarios puedan descubrir otros trabajos del elenco.
