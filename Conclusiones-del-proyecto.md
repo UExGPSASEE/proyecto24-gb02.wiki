@@ -26,7 +26,7 @@ El único criterio definido en este _Epic_ que no hemos implementado como tal es
 Por tanto, podríamos concluir que todas las condiciones de satisfacción de este _Epic_ han sido cumplimentados.
 
 ### Épico 2: Gestionar los usuarios y sus perfiles
-
+Se tuvieron algunas dificultades para completar todas las condiciones de satisfacción. No obstante, durante el periodo de revisión del proyecto se pudieron afinar y terminar de manera que se cumplen todos los criterios descritos al inicio de la planificación.
 
 ### Épico 3: Gestionar recomendaciones y otras interacciones de los usuarios con el contenido
 
