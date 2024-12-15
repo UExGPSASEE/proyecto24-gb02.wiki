@@ -29,7 +29,7 @@ Por tanto, podríamos concluir que todas las condiciones de satisfacción de est
 Se tuvieron algunas dificultades para completar todas las condiciones de satisfacción. No obstante, durante el periodo de revisión del proyecto se pudieron afinar y terminar de manera que se cumplen todos los criterios descritos al inicio de la planificación.
 
 ### Épico 3: Gestionar recomendaciones y otras interacciones de los usuarios con el contenido
-
+El microservicio funcionaba correctamente, pero aunque la lista personalizada se recuperaba correctamente en el microservicio, no se mostraba en la página principal de la interfaz, por lo que hubo que añadir la parte correspondiente a la carga de datos. Ahora se cumplen todas las condiciones de aceptación y se muestran correctamente en su totalidad.
 
 ### Épico 4: Desarrollar una interfaz accesible
 
