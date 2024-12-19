@@ -23,5 +23,6 @@ Bienvenidos al repositorio oficial del proyecto **StreamFlix, S.A.**, una plataf
 - **Gestión del proyecto con Jira**: Uso de la aplicación de planificación de proyectos Jira y decisiones tomadas para gestionar el proyecto.
 - **GIT e integración continua**: Uso del _software_ de control de versiones GIT e incorporación de todas las herramientas que sostienen la gestión e implementación del proyecto.
 - **Conclusiones del proyecto**: Análisis de los resultados finales obtenidos tras completar el desarrollo, revisando los objetivos y planes iniciales y hasta qué punto hemos logrado lo esperado.
+- **Correcciones**: Errores identificados por el profesor de GPS y cómo se han solucionado para la re-entrega de las prácticas.
 
 ¡Gracias por visitar nuestra wiki y esperamos que encuentres útil la información!
