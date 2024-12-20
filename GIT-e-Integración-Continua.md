@@ -27,6 +27,9 @@ Este enfoque también refuerza la colaboración en el equipo, ya que garantiza q
 
 En resumen, la integración continua en este proyecto ayuda a identificar problemas en una etapa temprana, mejora la eficiencia del desarrollo y asegura un nivel elevado de calidad en el código y los servicios. La configuración del workflow es un paso clave para garantizar que el proyecto se mantenga estable y funcional a medida que se realizan cambios constantes.
 
+## Problemas encontrados
+A lo largo del desarrollo con cada interacción _PUSH_ con la rama _Develop_ hemos podido observar que se analizaba también una carpeta "oculta" denominada _".history"_ dentro de la raíz del proyecto. Esta carpeta se generaba automáticamente y almacenaba versiones antiguas de los ficheros que conforman los microservicios, y que por ende están desactualizadas tanto en las referencias, como las variables. Es así que una parte de los resultados de la ejecución del _workflow_ son erróneos durante la tarea de análisis estático del código, y como consecuencia interrumpe con prontitud la ejecución del _workflow_ dejando comprobaciones como la ejecución de los _docker_ fuera. Para solucionar este problema hemos decidido eliminar la carpeta _".history"_ de todas las ramas y versiones, asegurandonos de que no exista en la estructura del proyecto en el momento de realizar un _PUSH_ sobre _Develop_.
+
 # Gestión del desarrollo y seguimiento de la planificación
 Durante el desarrollo del proyecto a lo largo de las cuatro iteraciones definidas, se ha seguido un patrón de acción. Este ha sido:
 
