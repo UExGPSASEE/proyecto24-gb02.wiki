@@ -144,18 +144,22 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
   **Condiciones de aceptación**:
   - La interfaz de usuario es sencilla e intuitiva, con menús claros y accesibles.
   - Los usuarios pueden explorar el contenido fácilmente desde la página de inicio y menús desplegables.
+  - La plataforma tiene tiempos de respuesta rápidos al interactuar con menús, filtros de búsqueda y carga de contenido.
+  - La interfaz utiliza una paleta de colores armoniosa y consistente a lo largo de la plataforma.
 
 - **HU4.2**: Como usuario, quiero una barra de búsqueda en la interfaz para encontrar contenido específico rápidamente por título o categoría.
 
   **Condiciones de aceptación**:
   - La barra de búsqueda es visible en la página de inicio y cabecera de todas las páginas.
   - Los usuarios pueden buscar por título, actores o géneros.
+  - Si no hay resultados que coincidan, se ofrece un mensaje informando de la situación.
 
 - **HU4.3**: Como usuario, quiero que la interfaz se adapte a diferentes dispositivos (móviles, tablets, escritorio) para poder ver contenido en cualquier lugar, es decir, responsive.
 
   **Condiciones de aceptación**:
   - La plataforma es responsive y se adapta a diferentes tamaños de pantalla (móvil, tablet, escritorio).
   - Las funcionalidades y la navegación se mantienen coherentes en todos los dispositivos.
+  - Los elementos interactivos (como botones y enlaces) tienen un tamaño adecuado para ser tocados con facilidad en pantallas táctiles.
 
 - **HU4.4**: Como usuario, quiero que la plataforma esté optimizada para usuarios con discapacidades, como soporte para subtítulos y navegación con teclado para garantizar la accesibilidad.
 
@@ -163,4 +167,6 @@ Para definir los requisitos del proyecto, seguiremos un enfoque basado en épico
   - El contenido ofrece subtítulos para usuarios con discapacidades auditivas.
   - El sistema permite navegar usando solo el teclado.
   - La plataforma cumple con estándares de accesibilidad (por ejemplo, WCAG).
+  - Los botones y enlaces son lo suficientemente grandes como para ser seleccionados con facilidad por usuarios con movilidad reducida o usando dispositivos de asistencia.
+
 
